@@ -3,7 +3,7 @@
 0. Introduction
 1. Openai_ros package
 2. Oepn manipulator
-3. Create Open manipultor environment
+3. Create the open manipultor environment
 
 **0. Introduction**
 
@@ -24,7 +24,7 @@ package는 위의 그림과 같은 class를 포함한다.
 
 **2. Open Manipulator**
 
-**3. Create Open manipultor environment**
+**3. Create the open manipultor environment**
 
 **References**
 * openai_ros wiki: http://wiki.ros.org/openai_ros
