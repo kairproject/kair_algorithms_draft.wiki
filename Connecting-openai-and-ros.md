@@ -21,7 +21,7 @@ package는 위의 그림과 같은 class를 포함한다.
 
 **2. Open Manipulator**
 
-**References:**
+**References**
 * openai_ros wiki: http://wiki.ros.org/openai_ros
 * open manipulator manuel: http://emanual.robotis.com/docs/en/platform/openmanipulator/
                             https://github.com/ROBOTIS-GIT/open_manipulator
