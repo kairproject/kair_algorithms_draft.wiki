@@ -1,13 +1,4 @@
 [TOC]
-
-**Contents**
-
-0 Introduction  
-1 Openai_ros package  
-1.1   
-2 Oepn manipulator  
-3 Create the open manipultor environment  
-
 ## 0. Introduction 
 
 Openai Gym은 Environments를 제공함으로써 강화학습 알고리즘을 비교하는것을 가능하게 한다.
