@@ -1,4 +1,15 @@
-[TOC]
+## Contents  
+0. Introduction  
+1. Openai_ros package  
+1.1 Dependencies  
+1.2 Installation  
+2. Open Manipulator  
+2.1 Dependencies  
+2.2 Installation  
+3. Create the open manipulator environment  
+4. References
+
+
 ## 0. Introduction 
 
 Openai Gym은 Environments를 제공함으로써 강화학습 알고리즘을 비교하는것을 가능하게 한다.
@@ -10,9 +21,12 @@ Openai Gym은 Environments를 제공함으로써 강화학습 알고리즘을 �
 먼저 openai_ros package를 설치하여야한다. 
 ![](http://wiki.ros.org/openai_ros?action=AttachFile&do=get&target=pipeline.png)
 package는 위의 그림과 같은 class를 포함한다. 
+#### **Training Environments:**
 * GazeboEnvironment: Gazebo와 Openai 환경을 연결한다.
 * RobotEnvironment: ROS 기반의 주요 로봇들을 지원한다. 센서 정보를 받아오거나 actions를 보낼 때 사용된다.
 * TaskEnvironment: GazeboEnvirionment와 RobotEnvironment에 함께 로봇을 학습 시킬때 수행될 task에 대한 정의가 있는 class이다.
+
+#### **Training Script**
 
 ### 1.1 Dependencies
 
@@ -24,9 +38,9 @@ package는 위의 그림과 같은 class를 포함한다.
 
 ### 2.2 Installation
 
-## 3. Create the open manipultor environment
+## 3. Create the open manipulator environment
 
-## References
+## 4. References
 * openai_ros wiki: http://wiki.ros.org/openai_ros
 * open manipulator manuel: http://emanual.robotis.com/docs/en/platform/openmanipulator/
                             https://github.com/ROBOTIS-GIT/open_manipulator
