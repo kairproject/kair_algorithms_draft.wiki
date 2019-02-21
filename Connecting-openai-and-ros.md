@@ -19,6 +19,8 @@ package는 위의 그림과 같은 class를 포함한다.
 * RobotEnvironment: ROS 기반의 주요 로봇들을 지원한다. 센서 정보를 받아오거나 actions를 보낼 때 사용된다.
 * TaskEnvironment: GazeboEnvirionment와 RobotEnvironment에 함께 로봇을 학습 시킬때 수행될 task에 대한 정의가 있는 class이다.
 
+
+
 **2. Open Manipulator**
 
 **References**
