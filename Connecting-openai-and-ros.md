@@ -22,7 +22,7 @@ Openai Gym은 Environments를 제공함으로써 강화학습 알고리즘을 �
 ![](http://wiki.ros.org/openai_ros?action=AttachFile&do=get&target=pipeline.png)
 package는 위의 그림과 같은 class를 포함한다. 
 #### **Training Environments:**
-* GazeboEnvironment: Gazebo와 Openai 환경을 연결한다.
+* GazeboEnvironment: Gazebo와 Openai 환경을 연결한다. _openai_ros_ package에서 **robot_gazebo_env.py**에 class code를 확인 할 수 있다. 수정이 필요한 경우 이곳에서 확인 하면 된다.
 * RobotEnvironment: ROS 기반의 주요 로봇들을 지원한다. 센서 정보를 받아오거나 actions를 보낼 때 사용된다.
 * TaskEnvironment: GazeboEnvirionment와 RobotEnvironment에 함께 로봇을 학습 시킬때 수행될 task에 대한 정의가 있는 class이다.
 
