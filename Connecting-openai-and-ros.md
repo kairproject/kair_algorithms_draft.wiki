@@ -1,8 +1,8 @@
 ## Contents  
-0. Introduction  
-1. Openai_ros package  
-1.1 Dependencies  
-1.2 Installation  
+0. Introduction 
+1. Backgrounds 
+1.1 RL algo 
+1.2 Robotics 
 2. Open Manipulator  
 2.1 Dependencies  
 2.2 Installation  
