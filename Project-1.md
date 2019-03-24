@@ -1,6 +1,8 @@
 # KAIR 1st Project
 
-## Environment
+### Introduction
+
+### Environment
 - ROS
 - Real
   - OpenManipulator
@@ -8,7 +10,7 @@
   - gym
   - gazebo
 
-## Reinforcement Learning
+### Reinforcement Learning
 - SAC
 - TD3
 - fD
@@ -17,13 +19,13 @@
 - Domain randomization 
 - Sim2Real
 
-## Robotics
+### Robotics
 - OpenManipulator controller
 - Manually designed controller
 
-## Continuous Integration
+### Continuous Integration
 - Git
 - Docker
 - wandb
 
-## References
+### References
