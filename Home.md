@@ -1,5 +1,3 @@
-# KAIR 1st Project
-
 ### Introduction
 
 ### Environment
