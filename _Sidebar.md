@@ -2,20 +2,20 @@
   <img src="https://user-images.githubusercontent.com/6107926/54689322-a0503500-4b62-11e9-87f7-aff03dbbb6dd.png" alt="KAIR"/>
 </p>
 
-## Environment
+### Environment
 
-### OpenAI Gym
+#### OpenAI Gym
 
 
-### [ROS](./ROS)
+#### [ROS](./ROS)
 
 [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
 
 
-### Gazebo (Sim)
+#### Gazebo (Sim)
 
 
-### OpenManipulator (Real)
+#### OpenManipulator (Real)
 
 Default Controller
 
@@ -23,24 +23,20 @@ Demo Controller
 
 
 
-## Reinforcement Learning
+### Reinforcement Learning
 
-### Algorithms
-[Soft Actor Critic (SAC)](Soft-Actor-Critic-(SAC))
+#### Algorithms
+- [SAC](Soft-Actor-Critic-(SAC))
+- [TD3](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
+- [fD](from-Demonstrations-(fD))
+- HER
+- PER
 
-[Twin Delayed DDPG (TD3)](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
+#### Sim2Real
 
-[from Demo (fD)](from-Demonstrations-(fD))
+- Domain Randomization
 
-Hindsight Experience Replay (HER)
-
-Prioritized Experience Replay (PER)
-
-### Sim2Real
-
-Domain Randomization
-
-## Continuous Integration
-### Git
-### Docker
-### wandb
+### Continuous Integration
+#### Git
+#### Docker
+#### wandb
