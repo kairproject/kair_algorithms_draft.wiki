@@ -2,16 +2,6 @@
   <img src="https://user-images.githubusercontent.com/6107926/54689322-a0503500-4b62-11e9-87f7-aff03dbbb6dd.png" alt="KAIR"/>
 </p>
 
-### Environment
-
-- OpenAI Gym
-- [ROS](./ROS)
-- [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
-- Gazebo (Sim)
-- OpenManipulator (Real)
-- OpenManipulator Default Controller
-- OpenManipulator Demo Controller
-
 ### RL Algorithms
 
 - [SAC](Soft-Actor-Critic-(SAC))
@@ -20,9 +10,24 @@
 - HER
 - PER
 
+### Environment
+
+- OpenAI Gym
+- [ROS](./ROS)
+- [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
+- Gazebo (Sim)
+- OpenManipulator (Real)
+
+### OpenManipulator
+
+- Default Controller
+- Demo Controller
+
 ### Sim2Real
 
 - Domain Randomization
+
+### Repository Structure
 
 ### Continuous Integration
 - Git
