@@ -3,20 +3,21 @@
 </p>
 
 ### Environment
-- [ROS](./ROS)
+- Simulation
+  - OpenAI Gym
+  - Gazebo
 - Real
   - OpenManipulator
-- Simulation
-  - gym
-  - gazebo
+- [ROS](./ROS)
 
 ### Reinforcement Learning
-- SAC
-- TD3
-- fD
-- HER
-- PER
-- Domain randomization 
+- Algorithms
+  - SAC
+  - TD3
+  - fD
+  - HER
+  - PER
+- Domain Randomization 
 - Sim2Real
 
 ### Robotics
