@@ -1,5 +1,8 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/6107926/54689322-a0503500-4b62-11e9-87f7-aff03dbbb6dd.png" alt="KAIR"/>
+</p>
 
-## Environment
+### Environment
 - [ROS](./ROS)
 - Real
   - OpenManipulator
@@ -7,7 +10,7 @@
   - gym
   - gazebo
 
-## Reinforcement Learning
+### Reinforcement Learning
 - SAC
 - TD3
 - fD
@@ -16,13 +19,11 @@
 - Domain randomization 
 - Sim2Real
 
-## Robotics
+### Robotics
 - OpenManipulator controller
 - Manually designed controller
 
-## Continuous Integration
+### Continuous Integration
 - Git
 - Docker
 - wandb
-
-## References
