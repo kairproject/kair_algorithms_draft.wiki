@@ -13,7 +13,7 @@
 
 ### Reinforcement Learning
 - Algorithms
-  - SAC
+  - [SAC](Soft-Actor-Critic-(SAC))
   - TD3
   - fD
   - HER
