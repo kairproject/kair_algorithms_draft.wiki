@@ -15,7 +15,7 @@
 - Algorithms
   - [SAC](Soft-Actor-Critic-(SAC))
   - [TD3](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
-  - fD
+  - [fD](from-Demonstrations-(fD))
   - HER
   - PER
 - Sim2Real
