@@ -3,12 +3,12 @@
 </p>
 
 ### Environment
-- Simulation
-  - OpenAI Gym
-  - Gazebo
-- Real
-  - OpenManipulator
+- OpenAI Gym
 - [ROS](./ROS)
+  - [Connecting OpenAI Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
+- Gazebo (Sim)
+- OpenManipulator (Real)
+
 
 ### Reinforcement Learning
 - Algorithms
