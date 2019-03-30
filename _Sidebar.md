@@ -5,7 +5,7 @@
 ### Environment
 - OpenAI Gym
 - [ROS](./ROS)
-  - [Connecting OpenAI Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
+  - [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
 - Gazebo (Sim)
 - OpenManipulator (Real)
 
