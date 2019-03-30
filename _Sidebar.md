@@ -4,39 +4,27 @@
 
 ### Environment
 
-#### OpenAI Gym
+- OpenAI Gym
+- [ROS](./ROS)
+- [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
+- Gazebo (Sim)
+- OpenManipulator (Real)
+- OpenManipulator Default Controller
+- OpenManipulator Demo Controller
 
+### RL Algorithms
 
-#### [ROS](./ROS)
-
-[Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
-
-
-#### Gazebo (Sim)
-
-
-#### OpenManipulator (Real)
-
-Default Controller
-
-Demo Controller
-
-
-
-### Reinforcement Learning
-
-#### Algorithms
 - [SAC](Soft-Actor-Critic-(SAC))
 - [TD3](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
 - [fD](from-Demonstrations-(fD))
 - HER
 - PER
 
-#### Sim2Real
+### Sim2Real
 
 - Domain Randomization
 
 ### Continuous Integration
-#### Git
-#### Docker
-#### wandb
+- Git
+- Docker
+- wandb
