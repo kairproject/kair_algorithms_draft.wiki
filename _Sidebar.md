@@ -26,15 +26,15 @@ Demo Controller
 ## Reinforcement Learning
 
 ### Algorithms
-[SAC](Soft-Actor-Critic-(SAC))
+[Soft Actor Critic (SAC)](Soft-Actor-Critic-(SAC))
 
-[TD3](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
+[Twin Delayed DDPG (TD3)](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
 
-[fD](from-Demonstrations-(fD))
+[from Demo (fD)](from-Demonstrations-(fD))
 
-HER
+Hindsight Experience Replay (HER)
 
-PER
+Prioritized Experience Replay (PER)
 
 ### Sim2Real
 
