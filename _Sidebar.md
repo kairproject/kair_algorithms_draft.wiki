@@ -8,7 +8,8 @@
   - [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
 - Gazebo (Sim)
 - OpenManipulator (Real)
-
+  - Default Controller
+  - Demo Controller
 
 ### Reinforcement Learning
 - Algorithms
@@ -17,12 +18,8 @@
   - fD
   - HER
   - PER
-- Domain Randomization 
 - Sim2Real
-
-### Robotics
-- OpenManipulator controller
-- Manually designed controller
+  - Domain Randomization
 
 ### Continuous Integration
 - Git
