@@ -14,7 +14,7 @@
 ### Reinforcement Learning
 - Algorithms
   - [SAC](Soft-Actor-Critic-(SAC))
-  - TD3
+  - [TD3](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
   - fD
   - HER
   - PER
