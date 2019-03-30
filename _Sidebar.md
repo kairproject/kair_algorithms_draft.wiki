@@ -27,12 +27,18 @@ Demo Controller
 
 ### Algorithms
 [SAC](Soft-Actor-Critic-(SAC))
+
 [TD3](Twin-Delayed-Deep-Deterministic-Policy-Gradient-(TD3))
+
 [fD](from-Demonstrations-(fD))
+
 HER
+
 PER
-Sim2Real
-- Domain Randomization
+
+### Sim2Real
+
+Domain Randomization
 
 ## Continuous Integration
 ### Git
