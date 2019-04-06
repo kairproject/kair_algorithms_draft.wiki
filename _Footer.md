@@ -8,5 +8,3 @@ Here are some suggestions:
 - Add links to external resources
 - Fix typos
 
-
-ROS
