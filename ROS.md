@@ -52,3 +52,19 @@ ROS에서 사용되는 환경변수인 ROS_ROOT, ROS_PACAKGE_PATH 등이 제대�
 ```
 $  export | grep ROS
 ```
+
+# Workspace 생성
+## catkin_workspace 생성
+```
+$ mkdir -p ~/catkin_ws/src
+$ cd ~/catkin_ws/src
+$ catkin_init_workspace
+
+처음 작업공간을 만들었을 땐는 catkin_ws/src/ 폴더 안에 CMakeLists.txt 파일 하나가 존재합니다.
+
+CMakeLists.txt 파일만 존재하지만 catkin_make 명령으로 이 작업공간을 "빌드"하는 것이 가능합니다.
+cakin_make에 대한 추가 설명은 다음 링크를 참고해주세요.
+
+$ cd ~/catkin_ws/
+$ catkin_make
+```
