@@ -24,16 +24,16 @@ bashrc 파일 맨 하단에
 아래의 text를 모두 적습니다. 
 ```
 alias eb='nano ~/.bashrc'
- alias sb='source ~/.bashrc'
- alias cw='cd ~/catkin_ws'
- alias cs='cd ~/catkin_ws/src'
- alias cm='cd ~/catkin_ws && catkin_make'
+alias sb='source ~/.bashrc'
+alias cw='cd ~/catkin_ws'
+alias cs='cd ~/catkin_ws/src'
+alias cm='cd ~/catkin_ws && catkin_make'
 
- source /opt/ros/kinetic/setup.bash
- source ~/catkin_ws/devel/setup.bash
+source /opt/ros/kinetic/setup.bash
+source ~/catkin_ws/devel/setup.bash
 
- export ROS_MASTER_URI=http://localhost:11311
- export ROS_HOSTNAME=localthost
+export ROS_MASTER_URI=http://localhost:11311
+export ROS_HOSTNAME=localthost
 ```
 파일을 수정하고 저장한 후 마무리 해줍니다.
 ```
@@ -68,3 +68,6 @@ cakin_make에 대한 추가 설명은 다음 링크를 참고해주세요.
 $ cd ~/catkin_ws/
 $ catkin_make
 ```
+
+ROS Package 생성/빌드
+ROS Package 구성
