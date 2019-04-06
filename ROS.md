@@ -71,4 +71,16 @@ $ catkin_make
 
 # ROS Package 생성/빌드
 ## ROS Package 구성
-
+ROS workspace_folder 예시입니다
+```
+workspace_folder/        -- 작업공간
+  src/                   -- 소스 폴더
+    CMakeLists.txt       -- catkin이 제공하는 '최상위'의 CMake 파일,
+    package_1/
+      CMakeLists.txt     -- package_1에 대한 CMakeLists.txt 파일
+      package.xml        -- package_1에 대한 매니패스트
+    ...
+    package_n/
+      CMakeLists.txt     -- package_n에 대한 CMakeLists.txt 파일
+      package.xml        -- package_n에 대한 매니패스트
+```
