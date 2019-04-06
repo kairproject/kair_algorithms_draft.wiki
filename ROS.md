@@ -101,7 +101,7 @@ rospack 명령어를 사용하여 의존성을 가지는 패키지들을 확인�
 
 beginner_tutorials > rospy > roscpp
 ```
- $ rospack depends1 beginner_tutorials
- $ roscd beginner_tutorials
+ $ rospack depends1 kair_algorithms
+ $ roscd kair_algorithms
  $ cat package.xml
 ```
