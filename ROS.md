@@ -105,3 +105,41 @@ beginner_tutorials > rospy > roscpp
  $ roscd kair_algorithms
  $ cat package.xml
 ```
+
+# ROS 노드 이해하기
+ROS graph의 개념을 소개하고 roscore, rosnode, rosrun 을 다루고 있습니다.
+```
+그래프 컨셉 소개
+- Nodes
+- Messages
+- Topics
+- Master
+- rosout
+- roscore
+```
+rospack 명령어를 사용하여 의존성을 가지는 패키지들을 확인할 수 있다.
+
+beginner_tutorials > rospy > roscpp
+```
+ $ roscore
+```
+rosnode list 명령어는 실행중인 노드를 보여줍니다.
+```
+ $ rosnode list
+ 
+   /rosout
+```
+패키지 안의 노드를 직접 실행할 수 있게 해줍니다. (package path를 몰라도 됩니다.)
+```
+ $ rosrun turtlesim turtlesim_node
+ 
+ # rosrun [package_name] [node_name]
+```
+```
+ $ rosnode list
+ 
+   / rosout
+   / tutlesim
+   
+ $ rosnode ping my_turtle
+```
