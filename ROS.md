@@ -84,3 +84,24 @@ workspace_folder/        -- 작업공간
       CMakeLists.txt     -- package_n에 대한 CMakeLists.txt 파일
       package.xml        -- package_n에 대한 매니패스트
 ```
+std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials’ 패키지를 만들기 위해 catkin_creaet_pkg 스크립트를 사용합니다.
+
+아래를 수행하면 package.xml과 CMakeLists.txt이 들어있는 beginner_tutorials 폴더가 만들어집니다.
+```
+ $ cd ~/catkin_ws/src
+ $ catkin_create_pkg kair_algorithms std_msgs rospy roscpp
+ # catkin_create_pkg <package_name> [depend1] [depend2] [depend3]
+```
+## catkin_make
+```
+ $ cd ~/catkin_ws
+ $ catkin_make
+```
+rospack 명령어를 사용하여 의존성을 가지는 패키지들을 확인할 수 있습니다.
+
+beginner_tutorials > rospy > roscpp
+```
+ $ rospack depends1 beginner_tutorials
+ $ roscd beginner_tutorials
+ $ cat package.xml
+```
