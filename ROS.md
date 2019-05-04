@@ -183,10 +183,10 @@ $ rostopic list
 # ROS service
 `        self.sub_joint_state = rospy.Subscriber(
             "/open_manipulator/joint_states", JointState, self.joint_state_callback
-        )`는 positions, velocities, efforts를 subscribe 합니다.
+        )`는 positions, velocities, efforts를 subscribe 합니다.<br>
 초기 변수를 `        self.joint_positions = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
         self.joint_velocities = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-        self.joint_efforts = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]'로 정의하고 로봇에서 joint 정보를 받습니다.
+        self.joint_efforts = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]'로 정의하고 로봇에서 joint 정보를 받습니다.`
 ```
     def init_subscribe_node(self):
         # TODO: write docstring
