@@ -75,7 +75,7 @@ sudo source /opt/ros/${ROS_DISTRO}/setup.bash && catkin_make
 $ cd ~/catkin_ws/src
 $ catkin_init_workspace
 ```
-처음 작업공간을 만들었을 땐는 catkin_ws/src/ 폴더 안에 CMakeLists.txt 파일 하나가 존재합니다.
+처음 작업공간을 만들었을 땐는 catkin_ws/src/ 폴더 안에 CMakeLists.txt 파일 하나가 존재합니다.<br>
 위의 설치 및 환경설정을 따라오셨으면 catkin_ws/src/ 안에 이미 폴더들이 있을 것 입니다.
 ### ROS 파일 빌드
 catkin_make 명령으로 이 작업공간을 "빌드"하는 것이 가능합니다.
@@ -98,7 +98,7 @@ workspace_folder/        -- 작업공간
       package.xml        -- package_n에 대한 매니패스트
 ```
 예시)
-std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials’ 패키지를 만들기 위해 catkin_creaet_pkg 스크립트를 사용합니다.
+std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials’ 패키지를 만들기 위해 catkin_creaet_pkg 스크립트를 사용합니다.<br>
 아래를 수행하면 package.xml과 CMakeLists.txt이 들어있는 beginner_tutorials 폴더가 만들어집니다.
 ```
  $ cd ~/catkin_ws/src
