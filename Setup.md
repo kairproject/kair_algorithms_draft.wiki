@@ -29,5 +29,3 @@
 ![image](https://user-images.githubusercontent.com/17582508/57175481-8dca5a80-6e87-11e9-9e81-cc93b0a6aab0.png)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175482-91f67800-6e87-11e9-9606-c123e6f8b4ed.png)
-
-![image](https://user-images.githubusercontent.com/17582508/57175510-da159a80-6e87-11e9-8f60-2d1306f4307b.gif)
