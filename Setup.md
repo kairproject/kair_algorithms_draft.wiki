@@ -6,7 +6,7 @@
 - U2D2(붉은색)과 연결될 USB를 서버 컴퓨터에 연결한다.
 - 보드(파란색)에 연결될 단자를 콘센트에 연결한다.
 - 전원은 켜지 않는다.
-- 아래 그림과 같이 연결한다.
+- 아래 그림과 같이 연결한다.  
 ![manipulator_connect](https://user-images.githubusercontent.com/17582508/57175431-07ae1400-6e87-11e9-9112-229f71723514.png)
 
 ### USB 연결 체크
@@ -28,7 +28,7 @@
     - 성공 시
 ![pos_read_write_test_success](https://user-images.githubusercontent.com/17582508/57175465-5c518f00-6e87-11e9-9503-ec81ba7e5b76.png)
 
-## Hardware 실행
+## 실행
 - 보드 전원을 켠다.
 ![board_power_on](https://user-images.githubusercontent.com/17582508/57175467-64a9ca00-6e87-11e9-946e-6192f9da4d69.png)
 - terminal을 실행한다. (각 명령마다 개별적인 terminal에 실행한다.)
@@ -50,7 +50,7 @@
 ![manipulator_move](https://user-images.githubusercontent.com/17582508/57175740-2bbf2480-6e8a-11e9-8c86-4909003d2bcf.gif)
 
 ## 종료
-- Terminal을 종료 순서
+- Terminal 종료 순서
     1. `open_manipulator_goal_publisher.py`
     2. `open_manipulator_position_control.py`
     3. `pos_read_write.py`
