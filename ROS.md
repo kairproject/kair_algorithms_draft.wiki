@@ -1,6 +1,5 @@
 ### 1. ROS 설치 및 환경설정
 ### 2. ROS 작업공간
-### ROS 파일 빌드
 ### 3. ROS node
 ### 4. ROS msg/srv
 ### 5. ROS topic
@@ -106,9 +105,85 @@ std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials�
  $ catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
  # catkin_create_pkg <package_name> [depend1] [depend2] [depend3]
 ```
-
-
 # ROS node
-# ROS msg/srv
+ROS를 실행시켜줍니다.
+```
+roscore
+```
+rosrun 명령으로 패키지 안의 노드를 직접 실행시킬 수 있게 해줍니다.
+```
+rosrun kairproject openmanipultor
+ # rosrun [package_name] [node_name]
+```
 # ROS topic
+```
+    def init_publish_node(self):
+        # TODO: write docstring
+
+        self.pub_gripper_position = rospy.Publisher(
+            "/open_manipulator/gripper_position/command", Float64, queue_size=1
+        )
+        self.pub_gripper_sub_position = rospy.Publisher(
+            "/open_manipulator/gripper_sub_position/command", Float64, queue_size=1
+        )
+        self.pub_joint1_position = rospy.Publisher(
+            "/open_manipulator/joint1_position/command", Float64, queue_size=1
+        )
+        self.pub_joint2_position = rospy.Publisher(
+            "/open_manipulator/joint2_position/command", Float64, queue_size=1
+        )
+        self.pub_joint3_position = rospy.Publisher(
+            "/open_manipulator/joint3_position/command", Float64, queue_size=1
+        )
+        self.pub_joint4_position = rospy.Publisher(
+            "/open_manipulator/joint4_position/command", Float64, queue_size=1
+        )
+
+        self.joints_position_cmd = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+        self.kinematics_cmd = [0.0, 0.0, 0.0]
+```
+
 # ROS service
+```
+    def init_subscribe_node(self):
+        # TODO: write docstring
+
+        self.sub_joint_state = rospy.Subscriber(
+            "/open_manipulator/joint_states", JointState, self.joint_state_callback
+        )
+        self.sub_kinematics_pose = rospy.Subscriber(
+            "/open_manipulator/gripper/kinematics_pose",
+            KinematicsPose,
+            self.kinematics_pose_callback,
+        )
+        self.sub_robot_state = rospy.Subscriber(
+            "/open_manipulator/states", OpenManipulatorState, self.robot_state_callback
+        )
+
+        self.joint_names = [
+            "gripper",
+            "gripper_sub",
+            "joint1",
+            "joint2",
+            "joint3",
+            "joint4",
+        ]
+        self.joint_positions = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+        self.joint_velocities = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+        self.joint_efforts = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+        self._gripper_position = [0.0, 0.0, 0.0]
+        self._gripper_orientation = [0.0, 0.0, 0.0, 0.0]
+        self.distance_threshold = self.cfg["DISTANCE_THRESHOLD"]
+
+        self.moving_state = ""
+        self.actuator_state = ""
+```
+# ROS msg/srv
+```
+from gazebo_msgs.srv import DeleteModel, GetModelState, SpawnModel
+from geometry_msgs.msg import Pose
+from open_manipulator_msgs.msg import KinematicsPose, OpenManipulatorState
+from sensor_msgs.msg import JointState
+from std_msgs.msg import Float64
+```
