@@ -124,10 +124,11 @@ rosrun kairproject openmanipulator
 <br>
 ROS에서 사용되는 통신 개념을 소개합니다.
 여기서는 ROS topic, service 두 가지 개념을 사용합니다.
-* Topics<br>
+* Topics
 노드는 주어진 토픽에 대해 publishing을 통해 메세지를 보내게 됩니다 토픽은 메세지의 내용을 구별하는 이름입니다. 특정 종류의 데이터에 관심이 있는 노드는 토픽에 대해서 subscribe 하게 됩니다. 하나의 토픽에 대해 여러개의 publisher와 subscriber가 있을 수 있고, 하나의 노드가 여러개의 토픽으로 publish하고 subscribe 할 수 있습니다.<br>
-* Service<br>
+* Service
 publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호작용에 적합하지 않습니다. 서비스는 request와 reply 중 한 쌍의 메세지 구조로 정의됩니다. 제공 노드는 이름으로 서비스를 제공하고, service client는 request를 보내고 service server는 응답을 기다림으로써 서비스를 사용합니다.<br>
+
 # ROS msg/srv
 프로젝트에서 사용된 msg, srv 입니다.<br>
 [Openmanipulator 제조사 ROBOTIS 에서 제공하는 open_manipulator_msgs 입니다.](https://github.com/ROBOTIS-GIT/open_manipulator_msgs)
