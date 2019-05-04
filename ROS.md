@@ -105,6 +105,7 @@ std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials�
  $ catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
  # catkin_create_pkg <package_name> [depend1] [depend2] [depend3]
 ```
+
 # ROS node
 * Master
 roscore로 실행하고, 네임서버와 비슷한 역할을 수행합니다. 마스터를 실행하면 노드 이름 등록 및 조회, 메세지 통신 할 수 있습니다. 마스터가 없으면 노드는 서로를 찾고 메세지를 교환하거나 서비스를 호출할 수 없습니다.
@@ -134,6 +135,7 @@ ROS에서 사용되는 통신 개념을 소개합니다.
 publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호작용에 적합하지 않습니다. 서비스는 request와 reply 중 한 쌍의 메세지 구조로 정의됩니다. 제공 노드는 이름으로 서비스를 제공하고, service client는 request를 보내고 service server는 응답을 기다림으로써 서비스를 사용합니다.<br>
 `service server`
 `service client`
+
 # ROS msg/srv
 ```
 from gazebo_msgs.srv import DeleteModel, GetModelState, SpawnModel
