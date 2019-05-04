@@ -20,11 +20,14 @@
 
 ![image](https://user-images.githubusercontent.com/17582508/57175473-712e2280-6e87-11e9-9334-76b2325ed188.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175476-78553080-6e87-11e9-9405-a3126ebb8239.png)
+![rosrun modud_kair_control open_manipulator_position_control py ](https://user-images.githubusercontent.com/17582508/57175728-fdd9e000-6e89-11e9-8175-df7da1684a21.gif)
+
+![open_manipulator_goal_publisher](https://user-images.githubusercontent.com/17582508/57175732-10ecb000-6e8a-11e9-90ba-d9607fcc2fe7.gif)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175478-7d19e480-6e87-11e9-9ba4-5d4b46bfc95b.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175479-81460200-6e87-11e9-90e9-fbaa30164a82.png)
+![manipulator_move](https://user-images.githubusercontent.com/17582508/57175740-2bbf2480-6e8a-11e9-8c86-4909003d2bcf.gif)
+
 
 ![image](https://user-images.githubusercontent.com/17582508/57175481-8dca5a80-6e87-11e9-9e81-cc93b0a6aab0.png)
 
