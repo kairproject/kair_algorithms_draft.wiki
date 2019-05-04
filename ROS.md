@@ -110,28 +110,28 @@ std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials�
 * Master
 roscore로 실행하고, 네임서버와 비슷한 역할을 수행합니다. 마스터를 실행하면 노드 이름 등록 및 조회, 메세지 통신 할 수 있습니다. 마스터가 없으면 노드는 서로를 찾고 메세지를 교환하거나 서비스를 호출할 수 없습니다.
 <br>
-ROS를 실행시켜줍니다.
+ROS를 실행시켜줍니다.<br>
 ```
 roscore
-```
+```<br>
 * Nodes
 노드는계산을 수행하는 최소 단위 런타임 프로세스 입니다. ROS 제어 시스템은 많은 노드로 구성되어 있습니다. 예를 들어, 하나의 노드는 레이저 범위 제어, 하나의 노드는 휠 모터 제어, 하나의 노드는 localization, 하나의 노드는 path planning, 하나의 노드는 graphical view of file system 등을 수행하도록 할 수 있습니다. ROS 노드는 rospy와 roscpp와 같은 ROS 클라이언트 라이브러리를 사용하여 작성됩니다.<br>
-rosrun 명령으로 패키지 안의 노드를 직접 실행시킬 수 있게 해줍니다.
+rosrun 명령으로 패키지 안의 노드를 직접 실행시킬 수 있게 해줍니다.<br>
 ```
 rosrun kairproject openmanipultor
  # rosrun [package_name] [node_name]
-```
+```<br>
 * Messages
-노드는 메세지를 전달하여 서로 통신 합니다.
+노드는 메세지를 전달하여 서로 통신 합니다.<br>
 ## ROS 통신 개념
-ROS에서 사용되는 통신 개념을 소개합니다.
-여기서는 ROS topic, service 두 가지 개념을 사용합니다.
-* Topics
+ROS에서 사용되는 통신 개념을 소개합니다.<br>
+여기서는 ROS topic, service 두 가지 개념을 사용합니다.<br>
+* Topics<br>
 노드는 주어진 토픽에 대해 publishing을 통해 메세지를 보내게 됩니다. 토픽은 메세지의 내용을 구별하는 이름입니다. 특정 종류의 데이터에 관심이 있는 노드는 토픽에 대해서 subscribe 하게 됩니다. 하나의 토픽에 대해 여러개의 publisher와 subscriber가 잇을 수 있고, 하나의 노드가 여러개의 토픽으로 publish하고 subscribe 할 수 있습니다.<br>
 `publisher node`
 `subscriber node`
 <br>
-* Services
+* Services<br>
 publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호작용에 적합하지 않습니다. 서비스는 request와 reply 중 한 쌍의 메세지 구조로 정의됩니다. 제공 노드는 이름으로 서비스를 제공하고, service client는 request를 보내고 service server는 응답을 기다림으로써 서비스를 사용합니다.<br>
 `service server`
 `service client`
