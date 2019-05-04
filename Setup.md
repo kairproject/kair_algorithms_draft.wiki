@@ -13,7 +13,7 @@
 - Mixcell을 켜서 현재 USB가 연결된 위치를 확인한다. 
     - Terminal에 `mixcell`
 ![mixcell](https://user-images.githubusercontent.com/17582508/57175450-43e17480-6e87-11e9-9b83-a896bf80e896.png)
-- BAURATE=100000, MAX. ID=100으로 설정한다.
+- BAURATE=1000000, MAX. ID=100으로 설정한다.
 - 아래 그림에서 PORTS를 바꿔가면서 **SCAN** 버튼을 누른다.
 ![mixcell_setup](https://user-images.githubusercontent.com/17582508/57175878-f287b400-6e8b-11e9-9e7a-87e597540e4e.png)
 
