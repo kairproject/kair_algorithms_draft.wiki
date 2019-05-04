@@ -1,10 +1,27 @@
-![image](https://user-images.githubusercontent.com/17582508/57175431-07ae1400-6e87-11e9-9112-229f71723514.png)
+# Setup
+Open manipulator 작동 방법을 설명합니다.
 
-![image](https://user-images.githubusercontent.com/17582508/57175450-43e17480-6e87-11e9-9b83-a896bf80e896.png)
+## Hardware 연결 및 연결 체크
+### Hardware 선 연결
+- U2D2(붉은색)과 연결될 USB를 서버 컴퓨터에 연결한다.
+- 보드(파란색)에 연결될 단자를 콘센트에 연결한다.
+- 전원은 켜지 않는다.
+- 아래 그림과 같이 연결한다.
+![manipulator_connect](https://user-images.githubusercontent.com/17582508/57175431-07ae1400-6e87-11e9-9112-229f71723514.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png)
+### USB 연결 체크
+- Mixcell을 켜서 현재 USB가 연결된 위치를 확인한다. 
+    - Terminal에 `mixcell`
+![mixcell](https://user-images.githubusercontent.com/17582508/57175450-43e17480-6e87-11e9-9b83-a896bf80e896.png)
+- BAURATE=100000, MAX. ID=100으로 설정한다.
+- 아래 그림에서 PORTS를 바꿔가면서 **SCAN** 버튼을 누른다.
+![mixcell_setup](https://user-images.githubusercontent.com/17582508/57175878-f287b400-6e8b-11e9-9e7a-87e597540e4e.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png)
+    - 연결된 USB일 때, (아래 Error message는 무시해도 된다. (파란색 네모))
+![mixcell_success](https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png)
+
+    - 연결된 USB가 아닐 때,
+![mixcell_fail](https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175462-56f44480-6e87-11e9-857c-99b992c086df.png)
 
