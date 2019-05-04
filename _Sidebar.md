@@ -20,7 +20,7 @@
 
 ### OpenManipulator
 
-- Default Controller
+- [Default Controller](Default-Controller)
 - Demo Controller
 
 ### Sim2Real
@@ -32,4 +32,4 @@
 ### Continuous Integration
 - Git
 - Docker
-- wandb
+- WandB
