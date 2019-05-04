@@ -115,6 +115,14 @@ rosrun 명령으로 패키지 안의 노드를 직접 실행시킬 수 있게 �
 rosrun kairproject openmanipultor
  # rosrun [package_name] [node_name]
 ```
+# ROS msg/srv
+```
+from gazebo_msgs.srv import DeleteModel, GetModelState, SpawnModel
+from geometry_msgs.msg import Pose
+from open_manipulator_msgs.msg import KinematicsPose, OpenManipulatorState
+from sensor_msgs.msg import JointState
+from std_msgs.msg import Float64
+```
 # ROS topic
 ```
     def init_publish_node(self):
@@ -178,12 +186,4 @@ rosrun kairproject openmanipultor
 
         self.moving_state = ""
         self.actuator_state = ""
-```
-# ROS msg/srv
-```
-from gazebo_msgs.srv import DeleteModel, GetModelState, SpawnModel
-from geometry_msgs.msg import Pose
-from open_manipulator_msgs.msg import KinematicsPose, OpenManipulatorState
-from sensor_msgs.msg import JointState
-from std_msgs.msg import Float64
 ```
