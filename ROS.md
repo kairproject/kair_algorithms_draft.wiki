@@ -131,6 +131,7 @@ ROS에서 사용되는 통신 개념을 소개합니다.
 publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호작용에 적합하지 않습니다. 서비스는 request와 reply 중 한 쌍의 메세지 구조로 정의됩니다. 제공 노드는 이름으로 서비스를 제공하고, service client는 request를 보내고 service server는 응답을 기다림으로써 서비스를 사용합니다.
 # ROS msg/srv
 프로젝트에서 사용된 msg, srv 입니다.
+[Openmanipulator 제조사 ROBOTIS 에서 제공하는 open_manipulator_msgs 입니다.](https://github.com/ROBOTIS-GIT/open_manipulator_msgs)
 ```
 from gazebo_msgs.srv import DeleteModel, GetModelState, SpawnModel
 from geometry_msgs.msg import Pose
