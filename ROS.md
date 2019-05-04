@@ -1,10 +1,10 @@
-### 1. ROS 설치
-### 2. ROS 환경설정
-### 3. ROS 작업공간
-### 4. ROS node
-### 5. ROS msg/srv
-### 6. ROS topic
-### 7. ROS service
+### 1. ROS 설치 및 환경설정
+### 2. ROS 작업공간
+### ROS 파일 빌드
+### 3. ROS node
+### 4. ROS msg/srv
+### 5. ROS topic
+### 6. ROS service
 
 # ROS 설치
 ## Docker 이용하여 ROS 및 프로젝트 환경 사용
@@ -70,3 +70,45 @@ sudo source /opt/ros/${ROS_DISTRO}/setup.bash && catkin_make
 ```
 
 # ROS Workspace
+## initial workspace
+### catkin workspace
+```
+$ cd ~/catkin_ws/src
+$ catkin_init_workspace
+```
+처음 작업공간을 만들었을 땐는 catkin_ws/src/ 폴더 안에 CMakeLists.txt 파일 하나가 존재합니다.
+위의 설치 및 환경설정을 따라오셨으면 catkin_ws/src/ 안에 이미 폴더들이 있을 것 입니다.
+### ROS 파일 빌드
+catkin_make 명령으로 이 작업공간을 "빌드"하는 것이 가능합니다.
+```
+$ cd ~/catkin_ws/
+$ catkin_make
+```
+## ROS Package 생성/빌드
+### ROS Package 구성
+```
+workspace_folder/        -- 작업공간
+  src/                   -- 소스 폴더
+    CMakeLists.txt       -- catkin이 제공하는 '최상위'의 CMake 파일,
+    package_1/
+      CMakeLists.txt     -- package_1에 대한 CMakeLists.txt 파일
+      package.xml        -- package_1에 대한 매니패스트
+    ...
+    package_n/
+      CMakeLists.txt     -- package_n에 대한 CMakeLists.txt 파일
+      package.xml        -- package_n에 대한 매니패스트
+```
+예시)
+std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials’ 패키지를 만들기 위해 catkin_creaet_pkg 스크립트를 사용합니다.
+아래를 수행하면 package.xml과 CMakeLists.txt이 들어있는 beginner_tutorials 폴더가 만들어집니다.
+```
+ $ cd ~/catkin_ws/src
+ $ catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
+ # catkin_create_pkg <package_name> [depend1] [depend2] [depend3]
+```
+
+
+# ROS node
+# ROS msg/srv
+# ROS topic
+# ROS service
