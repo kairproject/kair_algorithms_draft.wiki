@@ -1,6 +1,3 @@
-![image](https://user-images.githubusercontent.com/17582508/57175596-ebab7200-6e88-11e9-982f-a538326533ee.png)
-
-
 ![image](https://user-images.githubusercontent.com/17582508/57175431-07ae1400-6e87-11e9-9112-229f71723514.png)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175450-43e17480-6e87-11e9-9b83-a896bf80e896.png)
@@ -15,13 +12,13 @@
 
 ![image](https://user-images.githubusercontent.com/17582508/57175467-64a9ca00-6e87-11e9-946e-6192f9da4d69.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175468-696e7e00-6e87-11e9-9185-0fe6a6f9039b.png)
+![roscore](https://user-images.githubusercontent.com/17582508/57175620-31683a80-6e89-11e9-9c08-842d1aa919ab.gif)
+
+![rosrun modud_kair_control pos_read_write py](https://user-images.githubusercontent.com/17582508/57175656-6f655e80-6e89-11e9-99fd-169d75e07847.gif)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175470-6d020500-6e87-11e9-8937-af80d193adaa.png)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175473-712e2280-6e87-11e9-9334-76b2325ed188.png)
-
-![image](https://user-images.githubusercontent.com/17582508/57175474-74c1a980-6e87-11e9-9ced-e7adb867e2f6.png)
 
 ![image](https://user-images.githubusercontent.com/17582508/57175476-78553080-6e87-11e9-9405-a3126ebb8239.png)
 
