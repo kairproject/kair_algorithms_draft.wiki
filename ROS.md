@@ -186,7 +186,20 @@ $ rostopic list
         )`는 positions, velocities, efforts를 subscribe 합니다.<br>
 초기 변수를 `        self.joint_positions = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
         self.joint_velocities = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-        self.joint_efforts = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]'로 정의하고 로봇에서 joint 정보를 받습니다.`
+        self.joint_efforts = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]'`로 정의하고 로봇에서 joint 정보를 받습니다.
+
+`        self.sub_kinematics_pose = rospy.Subscriber(
+            "/open_manipulator/gripper/kinematics_pose",
+            KinematicsPose,
+            self.kinematics_pose_callback,
+        )`는 kinematicsPose를 subscribe 합니다. KinematicsPose는 position과 orientation이 있습니다. 초기 변수를 `        self._gripper_position = [0.0, 0.0, 0.0]
+        self._gripper_orientation = [0.0, 0.0, 0.0, 0.0]`로 정의하고 로봇에서 Pose 정보를 받습니다.
+
+Openmanipulator state는 moving 중인지, actuator가 사용가능한지 확인하는 메세지 입니다. `        self.sub_robot_state = rospy.Subscriber(
+            "/open_manipulator/states", OpenManipulatorState, self.robot_state_callback
+        )`로 openmanipulator state를 subscribe 합니다. 초기 변수를 `        self.moving_state = ""
+        self.actuator_state = ""`로 받고 string 메세지를 받습니다.
+
 ```
     def init_subscribe_node(self):
         # TODO: write docstring
