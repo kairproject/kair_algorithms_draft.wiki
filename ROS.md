@@ -118,7 +118,7 @@ rosrun 명령으로 패키지 안의 노드를 직접 실행시킬 수 있게 �
 ```
 rosrun kairproject openmanipulator
 # rosrun [package_name] [node_name]
-
+```
 * Messages
 노드는 메세지를 전달하여 서로 통신합니다.
 <br>
