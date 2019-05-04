@@ -1,5 +1,5 @@
 # Setup
-Open manipulator 작동 방법을 설명합니다.
+기본적인 Open manipulator 작동 방법을 설명합니다.
 
 ## Hardware 연결 및 연결 체크
 ### Hardware 선 연결
@@ -23,29 +23,36 @@ Open manipulator 작동 방법을 설명합니다.
     - 연결된 USB가 아닐 때,
 ![mixcell_fail](https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175462-56f44480-6e87-11e9-857c-99b992c086df.png)
+- `~/catkin_ws/src/modud_kair_control/scripts` path의 파일들 중 `pos_read_write.py`를 실행시켜 `DEVICENAME='dev/ttyUSB0'`와 같이 SCAN이 되는 PORT를 입력한다.
+![pos_read_write_test](https://user-images.githubusercontent.com/17582508/57175462-56f44480-6e87-11e9-857c-99b992c086df.png)
+    - 성공 시
+![pos_read_write_test_success](https://user-images.githubusercontent.com/17582508/57175465-5c518f00-6e87-11e9-9503-ec81ba7e5b76.png)
 
-![image](https://user-images.githubusercontent.com/17582508/57175465-5c518f00-6e87-11e9-9503-ec81ba7e5b76.png)
-
-![image](https://user-images.githubusercontent.com/17582508/57175467-64a9ca00-6e87-11e9-946e-6192f9da4d69.png)
-
+## Hardware 실행
+- 보드 전원을 켠다.
+![board_power_on](https://user-images.githubusercontent.com/17582508/57175467-64a9ca00-6e87-11e9-946e-6192f9da4d69.png)
+- terminal을 실행한다. (각 명령마다 개별적인 terminal에 실행한다.)
+    - `roscore` 실행.
 ![roscore](https://user-images.githubusercontent.com/17582508/57175620-31683a80-6e89-11e9-9c08-842d1aa919ab.gif)
-
+    - `rosrun modud_kair_control pos_read_write.py` 실행.
 ![rosrun modud_kair_control pos_read_write py](https://user-images.githubusercontent.com/17582508/57175656-6f655e80-6e89-11e9-99fd-169d75e07847.gif)
-
-![image](https://user-images.githubusercontent.com/17582508/57175470-6d020500-6e87-11e9-8937-af80d193adaa.png)
-
-![image](https://user-images.githubusercontent.com/17582508/57175473-712e2280-6e87-11e9-9334-76b2325ed188.png)
-
+        - 이 때, 주의할 점은 켰을 때의 위치로 manipulator가 고정되기 때문에 아래 그림과 같이 손으로 받쳐준다.
+![manipulator_setting](https://user-images.githubusercontent.com/17582508/57175470-6d020500-6e87-11e9-8937-af80d193adaa.png)
+        - 시작 상태 그림.
+![manipulator_setting_image](https://user-images.githubusercontent.com/17582508/57175473-712e2280-6e87-11e9-9334-76b2325ed188.png)
+    - `rosrun modud_kair_control open_manipulator_position_control.py` 실행.
 ![rosrun modud_kair_control open_manipulator_position_control py ](https://user-images.githubusercontent.com/17582508/57175728-fdd9e000-6e89-11e9-8175-df7da1684a21.gif)
-
+    - `rosrun modud_kair_control open_manipulator_goal_publisher.py` 실행. 아래 그림과 같이 0, 1, 2, 3을 고를 수 있다.
 ![open_manipulator_goal_publisher](https://user-images.githubusercontent.com/17582508/57175732-10ecb000-6e8a-11e9-90ba-d9607fcc2fe7.gif)
-
+        - 0 을 입력하면 아래와 같이 초기 상태로 변경되는 것을 확인 할 수 있다. (3, 4는 입력하지 말자. 현재 step input으로 구현되어 있어서 빠르게 움직인다.)
 ![image](https://user-images.githubusercontent.com/17582508/57175478-7d19e480-6e87-11e9-9ba4-5d4b46bfc95b.png)
-
+        - 실행 모습
 ![manipulator_move](https://user-images.githubusercontent.com/17582508/57175740-2bbf2480-6e8a-11e9-8c86-4909003d2bcf.gif)
 
-
-![image](https://user-images.githubusercontent.com/17582508/57175481-8dca5a80-6e87-11e9-9e81-cc93b0a6aab0.png)
-
-![image](https://user-images.githubusercontent.com/17582508/57175482-91f67800-6e87-11e9-9606-c123e6f8b4ed.png)
+## 종료
+- Terminal을 종료 순서
+    1. `open_manipulator_goal_publisher.py`
+    2. `open_manipulator_position_control.py`
+    3. `pos_read_write.py`
+- 보드의 전원 OFF시 로봇이 바닥에 떨어져 충격을 받는 것을 방지하기 위해 아래와 같이 로봇을 손으로 잡은 채로 꺼준다.
+![robot_catch_off](https://user-images.githubusercontent.com/17582508/57175481-8dca5a80-6e87-11e9-9e81-cc93b0a6aab0.png)
