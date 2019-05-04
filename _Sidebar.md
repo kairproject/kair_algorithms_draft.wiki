@@ -20,7 +20,8 @@
 
 ### OpenManipulator
 
-- [Default Controller](Default-Controller)
+- [Setup](Setup)
+- Default Controller
 - Demo Controller
 
 ### Sim2Real
