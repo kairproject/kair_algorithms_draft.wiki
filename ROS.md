@@ -138,7 +138,7 @@ from open_manipulator_msgs.msg import KinematicsPose, OpenManipulatorState
 from sensor_msgs.msg import JointState
 from std_msgs.msg import Float64
 ```
-<br>
+
 # ROS topic
 ```
     def init_publish_node(self):
