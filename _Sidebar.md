@@ -16,6 +16,7 @@
 - [ROS](./ROS)
 - [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
 - Gazebo (Sim)
+- [MuJoCo](MuJoCo) (Sim)
 - OpenManipulator (Real)
 
 ### OpenManipulator
