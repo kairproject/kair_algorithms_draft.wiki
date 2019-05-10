@@ -4,6 +4,7 @@
 sudo adduser $USER docker
 sudo gpasswd -a $USER docker 
 # logout / login
+```
 
 ## [nvidia-docker Installation (Ubuntu)](https://github.com/NVIDIA/nvidia-docker)
 ```
