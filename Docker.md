@@ -1,5 +1,5 @@
 ## [Docker Installation (Ubuntu)](https://docs.docker.com/install/linux/docker-ce/ubuntu/#extra-steps-for-aufs)
-최초 실행 시에 권한이 없다는 에러가 뜰 수 있다. 
+최초 실행 시에 권한이 없다는 에러가 뜰 수 있습니다. 
 ```
 sudo adduser $USER docker
 sudo gpasswd -a $USER docker 
@@ -39,7 +39,7 @@ docker logs [OPTIONS] [container ID]  # 컨테이너 로그 확인
 docker exec [container] [command]   # 컨테이너에 명령어 실행하기
 ```
 ## .dockerignore
-docker run을 실행시키면 build context for docker image라는게 뜨면서 용량이 증가하는데, 현재 폴더 내에 있는 것들을 참조하는 과정(context)을 거친다. container에 `COPY` 등을 하지 않을 파일들이라면 `.dockerignore` 파일에 추가해서 build 속도를 빠르게 할 수 있다.
+docker run을 실행시키면 build context for docker image라는게 뜨면서 용량이 증가하는데, 현재 폴더 내에 있는 것들을 참조하는 과정(context)을 거칩니다. container에 `COPY` 등을 하지 않을 파일들이라면 `.dockerignore` 파일에 추가해서 build 속도를 빠르게 할 수 있습니다.
 
 ## Dockerfile syntax
 ```
@@ -58,9 +58,8 @@ docker run -it -p 8888:8888 [image]:[version]
 Jupyter notebook --ip 0.0.0.0 --no-browser  # in container
 ```
 ## Nvidia-Docker runtime 
-docker run -it --runtime=nvidia --ipc=host [image id] /bin/bash
-
-runtime, ipc 옵션을 줘야 nvidia driver를 docker 내에서 인식할 수 있고 shared memory를 사용하는 framework(e.g. Pytorch)를 위해서는 ipc=host 옵션이 필요하다.
+`docker run -it --runtime=nvidia --ipc=host [image id] /bin/bash`
+runtime, ipc 옵션을 줘야 nvidia driver를 docker 내에서 인식할 수 있고 shared memory를 사용하는 framework(e.g. Pytorch)를 위해서는 ipc=host 옵션이 필요합니다.
 
 ## ROS dockerfile
 https://hub.docker.com/r/osrf/sros/dockerfile/
