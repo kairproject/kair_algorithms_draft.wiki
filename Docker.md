@@ -67,7 +67,7 @@ https://hub.docker.com/r/osrf/sros/dockerfile/
 ## Bash argument passing to Docker container
 https://stackoverflow.com/questions/32727594/how-to-pass-arguments-to-shell-script-through-docker-run/32728266
 
-## Docker mount container to host
+## Docker access container data from host
 https://forums.docker.com/t/how-to-access-containers-data-from-the-host/45453/24
 
 ## Dockerfiles for Deep Learning
