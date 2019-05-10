@@ -25,17 +25,17 @@ docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
 ## [Basic commands](https://docs.docker.com/engine/reference/commandline/docker/)
 ```
-docker run [image ID]  # 컨테이너 생성
+docker run [image_name]  # 컨테이너 생성
 docker ps  # 실행 중인 컨테이너 목록
 docker ps -a  # 전체 컨테이너 목록
-docker stop [container ID]  # 특정 컨테이너 중지 
-docker start [container ID]  # 특정 컨테이너 시작
-docker rm [container ID]  # 특정 컨테이너 삭제
+docker stop [container_id]  # 특정 컨테이너 중지 
+docker start [container_id]  # 특정 컨테이너 시작
+docker rm [container_id]  # 특정 컨테이너 삭제
 docker rm -v $(docker ps -a -q -f status=exited)  # 전체 중지된 컨테이너 삭제
 docker images  # 도커 이미지 목록
-docker pull [image name]  # 도커 이미지 다운로드
-docker rmi -f [image ID]  # 도커 이미지 삭제, -f를 주면 강제로 삭제한다. 
-docker logs [OPTIONS] [container ID]  # 컨테이너 로그 확인
+docker pull [image_name]  # 도커 이미지 다운로드
+docker rmi -f [image_name]  # 도커 이미지 삭제, -f를 주면 강제로 삭제한다. 
+docker logs [OPTIONS] [container_id]  # 컨테이너 로그 확인
 docker exec [container] [command]   # 컨테이너에 명령어 실행하기
 ```
 ## .dockerignore
@@ -54,21 +54,39 @@ EXPOSE  # 외부에 노출할 port 지정
 ```
 ## [Docker + Jupyter Notebook](https://stackoverflow.com/questions/38830610/access-jupyter-notebook-running-on-docker-container)
 ```
-docker run -it -p 8888:8888 [image]:[version]
+docker run -it -p 8888:8888 [image_name]
 Jupyter notebook --ip 0.0.0.0 --no-browser  # in container
 ```
 ## Nvidia-Docker runtime 
 `docker run -it --runtime=nvidia --ipc=host [image id] /bin/bash`
 runtime, ipc 옵션을 줘야 nvidia driver를 docker 내에서 인식할 수 있고 shared memory를 사용하는 framework(e.g. Pytorch)를 위해서는 ipc=host 옵션이 필요합니다.
 
+## [Docker access container data from host](https://forums.docker.com/t/how-to-access-containers-data-from-the-host/45453/24)
+`docker run -v “/path/to/host/directory:/path/inside/container” [image_name]`
+
 ## ROS dockerfile
 https://hub.docker.com/r/osrf/sros/dockerfile/
 
-## Bash argument passing to Docker container
-https://stackoverflow.com/questions/32727594/how-to-pass-arguments-to-shell-script-through-docker-run/32728266
+## [Bash argument passing to Docker container](https://stackoverflow.com/questions/32727594/how-to-pass-arguments-to-shell-script-through-docker-run/32728266)
 
-## Docker access container data from host
-https://forums.docker.com/t/how-to-access-containers-data-from-the-host/45453/24
+`file.sh`
+```
+#!/bin/bash
+echo Your container args are: "$@"
+```
 
+`Dockerfile`
+```
+FROM ubuntu:14.04
+COPY ./file.sh /
+ENTRYPOINT ["/file.sh"]
+CMD []
+```
+`shell`
+```
+docker build -t test .
+docker run test hello world
+Your container args are: hello world
+```
 ## Dockerfiles for Deep Learning
 https://github.com/ufoym/deepo
