@@ -33,5 +33,5 @@
 
 ### Continuous Integration
 - Git
-- Docker
+- [Docker](Docker)
 - WandB
