@@ -1,4 +1,6 @@
-## [Docker Installation (Ubuntu)](https://docs.docker.com/install/linux/docker-ce/ubuntu/#extra-steps-for-aufs)
+## Docker Installation (Ubuntu)
+우분투 설치 방법은 https://docs.docker.com/install/linux/docker-ce/ubuntu/#extra-steps-for-aufs 를 참고합시다.
+
 최초 실행 시에 권한이 없다는 에러가 뜰 수 있습니다. 
 ```
 sudo adduser $USER docker
@@ -6,7 +8,8 @@ sudo gpasswd -a $USER docker
 # logout / login
 ```
 
-## [nvidia-docker Installation (Ubuntu)](https://github.com/NVIDIA/nvidia-docker)
+## nvidia-docker Installation (Ubuntu)
+nvidia-docker 설치 방법은 https://github.com/NVIDIA/nvidia-docker 를 참고합시다.
 ```
 docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f
 sudo apt-get purge -y nvidia-docker
@@ -23,7 +26,7 @@ sudo pkill -SIGHUP dockerd
 
 docker run --runtime=nvidia --rm nvidia/cuda:9.0-base nvidia-smi
 ```
-## [Basic commands](https://docs.docker.com/engine/reference/commandline/docker/)
+## Basic commands
 ```
 docker run [image_name]  # 컨테이너 생성
 docker ps  # 실행 중인 컨테이너 목록
@@ -52,7 +55,7 @@ SHELL ["/bin/bash" "-c"]  # set default shell to bash
 ENV  # 환경 변수 설정 
 EXPOSE  # 외부에 노출할 port 지정
 ```
-## [Docker + Jupyter Notebook](https://stackoverflow.com/questions/38830610/access-jupyter-notebook-running-on-docker-container)
+## Docker + Jupyter Notebook
 ```
 docker run -it -p 8888:8888 [image_name]
 Jupyter notebook --ip 0.0.0.0 --no-browser  # in container
@@ -61,10 +64,10 @@ Jupyter notebook --ip 0.0.0.0 --no-browser  # in container
 `docker run -it --runtime=nvidia --ipc=host [image id] /bin/bash`
 runtime, ipc 옵션을 줘야 nvidia driver를 docker 내에서 인식할 수 있고 shared memory를 사용하는 framework(e.g. Pytorch)를 위해서는 ipc=host 옵션이 필요합니다.
 
-## [Docker access container data from host](https://forums.docker.com/t/how-to-access-containers-data-from-the-host/45453/24)
+## Docker access container data from host
 `docker run -v “/path/to/host/directory:/path/inside/container” [image_name]`
 
-## [Bash argument passing to Docker container](https://stackoverflow.com/questions/32727594/how-to-pass-arguments-to-shell-script-through-docker-run/32728266)
+## Bash argument passing to Docker container
 
 `file.sh`
 ```
