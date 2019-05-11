@@ -105,6 +105,16 @@ publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호�
 `from sensor_msgs.msg import JointState`
 `from std_msgs.msg import Float64`
 
+
+[JointPosition.msg](https://github.com/ROBOTIS-GIT/open_manipulator_msgs/blob/master/msg/JointPosition.msg)  
+
+```
+string[]   joint_name
+float64[]  position
+float64    max_accelerations_scaling_factor
+float64    max_velocity_scaling_factor
+```
+
 example of srv file  
 
 ```
