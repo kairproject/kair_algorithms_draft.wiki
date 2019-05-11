@@ -200,6 +200,37 @@ $ rostopic list
 ```
 
 ## # ROS Subscriber  
+joint state
+node: /open_manipulator/joint_states
+msg: JointState
+callback: joint_state_callback
+variables: joint_positions, joint_velocities, joint_efforts
+
+kinematics_pose
+node: /open_manipulator/gripper/kinematics_pos
+msg: KinematicsPose
+callback: kinematics_pose_callback
+variables: gripper_position, gripper_orientation
+
+openmanipulator_state
+node: /open_manipulator/states
+msg: OpenManipulatorState
+callback: robot_state_callback
+variables: moving_state, actuator_state
+
+|joint state|kinematics_pose|openmanipulator state|
+|:--:|:--:|:--:|
+|node: /open_manipulator/joint_states
+msg: JointState
+callback: joint_state_callback
+variables: joint_positions, joint_velocities, joint_efforts|node: /open_manipulator/gripper/kinematics_pos
+msg: KinematicsPose
+callback: kinematics_pose_callback
+variables: gripper_position, gripper_orientation|node: /open_manipulator/states
+msg: OpenManipulatorState
+callback: robot_state_callback
+variables: moving_state, actuator_state|
+<br>
 
 `        self.sub_joint_state = rospy.Subscriber(
             "/open_manipulator/joint_states", JointState, self.joint_state_callback
