@@ -107,10 +107,11 @@ publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호�
 
 example of srv file  
 
-```int64 A
-int64 B
----
-int64 Sum```
+`int64 A`
+`int64 B`
+`---`
+`int64 Sum`
+
 
 
 # ROS topic
