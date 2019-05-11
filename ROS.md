@@ -189,4 +189,4 @@ $ rostopic list
 |variables|joint_positions, joint_velocities, joint_efforts|gripper_position, gripper_orientation|moving_state, actuator_state|
 
 <br>
-[ros_interface.py line 77 init_subscriber_node](https://github.com/kairproject/kair_algorithms_draft/blob/master/scripts/envs/open_manipulator/ros_interface.py#L77)
+[ros_interface.py line 77 init_subscriber_node](https://github.com/kairproject/kair_algorithms_draft/blob/master/scripts/envs/open_manipulator/ros_interface.py#L77)  
