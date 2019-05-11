@@ -6,11 +6,11 @@
 ### 6. ROS service
 
 # ROS 설치
-## Docker 이용하여 ROS 및 프로젝트 환경 사용
+## 1. Docker 이용하여 ROS 및 프로젝트 환경 사용
 ROS 설치를 위해서는 다음 Dockerfile을 참고해주시기 바랍니다.<br>
 [Dockerfile for kairproject using ROS](https://github.com/kairproject/kair_algorithms_draft/blob/master/Dockerfile)
 
-## Local에 ROS 설치와 프로젝트를 위한 환경 설정
+## 2. Local에 ROS 설치와 프로젝트를 위한 환경 설정
 Dockerfile을 참고하여 local에서 ROS를 설치하여 환경을 설정하여 사용할 수 있습니다.
 ```
 sudo apt-get update && apt-get -y upgrade && apt-get -y install git wget vim
@@ -73,7 +73,6 @@ sudo source /opt/ros/${ROS_DISTRO}/setup.bash && catkin_make
 ### catkin workspace
 ```
 $ cd ~/catkin_ws/src
-$ catkin_init_workspace
 ```
 처음 작업공간을 만들었을 땐는 catkin_ws/src/ 폴더 안에 CMakeLists.txt 파일 하나가 존재합니다.<br>
 위의 설치 및 환경설정을 따라오셨으면 catkin_ws/src/ 안에 이미 폴더들이 있을 것 입니다.
