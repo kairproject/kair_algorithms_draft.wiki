@@ -172,6 +172,13 @@ $ rostopic list
 ## ROS Publisher    
 
 `self.joints_position_cmd = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]`는 gripper, gripper_sub, joint1, joint2, joint3, joint4 총 6개의 joints position을 제어하도록 명령을 줄 수 있습니다.
+
+| |joint position|
+|:--:|:--:|
+|node|/open_manipulator/gripper_position/command, open_manipulator/gripper_sub_position/command, /open_manipulator/joint1_position/command, /open_manipulator/joint2_position/command, /open_manipulator/joint3_position/command, /open_manipulator/joint4_position/command|
+|msg|Float64|
+|variables|joints_position_cmd|
+
 ```
     def init_publish_node(self):
         # TODO: write docstring
@@ -199,24 +206,7 @@ $ rostopic list
         self.kinematics_cmd = [0.0, 0.0, 0.0]
 ```
 
-## # ROS Subscriber  
-joint state
-node: /open_manipulator/joint_states
-msg: JointState
-callback: joint_state_callback
-variables: joint_positions, joint_velocities, joint_efforts
-
-kinematics_pose
-node: /open_manipulator/gripper/kinematics_pose
-msg: KinematicsPose
-callback: kinematics_pose_callback
-variables: gripper_position, gripper_orientation
-
-openmanipulator_state
-node: /open_manipulator/states
-msg: OpenManipulatorState
-callback: robot_state_callback
-variables: moving_state, actuator_state
+## ROS Subscriber  
 
 | |joint state|kinematics_pose|openmanipulator state|
 |:--:|:--:|:--:|:--:|
