@@ -14,7 +14,7 @@
 
 - OpenAI Gym
 - [ROS](./ROS)
-    - [Setup](./ROS_Setup)
+    - [Setup](./ROS/Setup)
 - [Connecting Gym and ROS](Connecting-OpenAI-Gym-and-ROS)
 - Gazebo (Sim)
 - [MuJoCo](MuJoCo-Setup) (Sim)
