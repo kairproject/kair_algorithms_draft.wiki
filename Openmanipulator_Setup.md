@@ -26,9 +26,9 @@
 ![mixcell_setup](https://user-images.githubusercontent.com/17582508/57175878-f287b400-6e8b-11e9-9e7a-87e597540e4e.png)
     - 실행 결과 (아래 Error message는 무시해도 된다. (파란색 네모))
 
-|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="500"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="500"/>|
-|:--:|:--:|
 |연결된 USB일 때| 연결된 USB가 아닐 때|
+|:--:|:--:|
+|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="500"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="500"/>|
 
 > _[동현님 아래 작업 체크 하는 이유 적어주세요.]_
 4. `~/catkin_ws/src/modud_kair_control/scripts` path의 파일들 중 `pos_read_write.py` 파일에서`DEVICENAME='dev/ttyUSB0'`와 같이 SCAN이 되는 PORT를 입력한다.
