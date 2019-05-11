@@ -83,7 +83,7 @@ $ cd ~/catkin_ws/
 $ catkin_make  
 ```
 
-`catkin_ws 캡쳐`  
+`TODO:catkin_ws 캡쳐`  
 <img src="https://user-images.githubusercontent.com/37301677/57565405-5106e200-73f8-11e9-940c-a19eccee45cd.PNG" width="800" height="500"/>  
 
 ## 2. ROS Package 생성/빌드
@@ -100,7 +100,7 @@ workspace_folder/        -- 작업공간
       CMakeLists.txt     -- package_n에 대한 CMakeLists.txt 파일
       package.xml        -- package_n에 대한 매니패스트
 ```
-`catkin_ws/src 안의 packages 구성된 모습 캡쳐`  
+`TODO:catkin_ws/src 안의 packages 구성된 모습 캡쳐`  
 <img src="https://user-images.githubusercontent.com/37301677/57565405-5106e200-73f8-11e9-940c-a19eccee45cd.PNG" width="800" height="500"/>  
 
 예시)
