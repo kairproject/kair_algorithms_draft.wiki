@@ -80,11 +80,12 @@ $ cd ~/catkin_ws/src
 catkin_make 명령으로 이 작업공간을 "빌드"하는 것이 가능합니다.
 ```
 $ cd ~/catkin_ws/
-$ catkin_make
+$ catkin_make  
+```
+
 `catkin_ws 캡쳐`  
 <img src="https://user-images.githubusercontent.com/37301677/57565405-5106e200-73f8-11e9-940c-a19eccee45cd.PNG" width="800" height="500"/>  
 
-```
 ## 2. ROS Package 생성/빌드
 ### ROS Package 구성
 ```
