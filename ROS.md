@@ -72,9 +72,9 @@ rosrun kairproject openmanipulator
 
 <br>
 
-# ROS 메세지 통신  
+# ROS 통신  
 
-ROS에서 사용되는 통신 개념을 소개합니다.<br>
+ROS에서 사용되는 통신 개념을 소개합니다.  
 여기서는 ROS topic, service 두 가지 개념을 사용합니다. 
 
 * Topics  
@@ -136,9 +136,8 @@ $ rostopic list
 |:--:|:--:|
 |node|/open_manipulator/gripper_position/command, open_manipulator/gripper_sub_position/command, /open_manipulator/joint1_position/command, /open_manipulator/joint2_position/command, /open_manipulator/joint3_position/command, /open_manipulator/joint4_position/command|
 |msg|Float64|
-|variables|joints_position_cmd|
 
-[ros_interface.py line 52 init_publisher_node](https://github.com/kairproject/kair_algorithms_draft/blob/master/scripts/envs/open_manipulator/ros_interface.py#L52)  
+코드 위치: [ros_interface.py line 52 init_publisher_node](https://github.com/kairproject/kair_algorithms_draft/blob/master/scripts/envs/open_manipulator/ros_interface.py#L52)  
 
 ## ROS Subscriber  
 
@@ -147,12 +146,8 @@ $ rostopic list
 |node|/open_manipulator/joint_states|/open_manipulator/gripper/kinematics_pose|/open_manipulator/states|
 |msg|JointState|KinematicsPose|OpenManipulatorState|
 |callback|joint_state_callback|kinematics_pose_callback|robot_state_callback|
-|variables|joint_positions, joint_velocities, joint_efforts|gripper_position, gripper_orientation|moving_state, actuator_state|
-
-<br>
-[ros_interface.py line 77 init_subscriber_node](https://github.com/kairproject/kair_algorithms_draft/blob/master/scripts/envs/open_manipulator/ros_interface.py#L77) 
-
  
+코드 위치: [ros_interface.py line 77 init_subscriber_node](https://github.com/kairproject/kair_algorithms_draft/blob/master/scripts/envs/open_manipulator/ros_interface.py#L77) 
 
 # ROS tf(transformation)  
 각 coordinate frame 간의 관계, 임의의 time에서 두 coodinate frame간 점, 벡터 등 변환
