@@ -1,11 +1,3 @@
-### 1. ROS 설치 및 환경설정
-### 2. ROS 작업공간
-### 3. ROS node
-### 4. ROS msg/srv
-### 5. ROS topic
-### 6. ROS service
-### 7. ROS tf
-
 # ROS 설치
 ## 1. Docker 이용하여 ROS 및 프로젝트 환경 사용
 ROS 설치를 위해서는 다음 Dockerfile을 참고해주시기 바랍니다.<br>
