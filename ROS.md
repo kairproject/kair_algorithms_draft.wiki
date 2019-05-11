@@ -188,7 +188,7 @@ $ rostopic list
         self.kinematics_cmd = [0.0, 0.0, 0.0]
 ```
 
-# ROS Subscriber  
+## # ROS Subscriber  
 
 `        self.sub_joint_state = rospy.Subscriber(
             "/open_manipulator/joint_states", JointState, self.joint_state_callback
