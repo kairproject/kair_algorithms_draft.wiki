@@ -1,4 +1,4 @@
-# ROS 설치
+# ROS 설치 (setup)
 ## 1. Docker 이용하여 ROS 및 프로젝트 환경 사용
 ROS 설치를 위해서는 다음 Dockerfile을 참고해주시기 바랍니다.<br>
 [Dockerfile for kairproject using ROS](https://github.com/kairproject/kair_algorithms_draft/blob/master/Dockerfile)
