@@ -122,6 +122,7 @@ rosrun kairproject openmanipulator
 * Messages<br>
 노드는 메세지를 전달하여 서로 통신합니다.
 <br>
+# ROS 메세지 통신
 ROS에서 사용되는 통신 개념을 소개합니다.
 여기서는 ROS topic, service 두 가지 개념을 사용합니다. 
 
