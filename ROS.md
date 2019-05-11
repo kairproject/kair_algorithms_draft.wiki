@@ -120,6 +120,8 @@ rosrun kairproject openmanipulator
 ```
 * Messages<br>
 노드는 메세지를 전달하여 서로 통신합니다.
+<img src="https://user-images.githubusercontent.com/37301677/57565467-63355000-73f9-11e9-901b-32f33a857f24.png" width="800" height="500"/>
+
 <br>
 
 # ROS 메세지 통신  
