@@ -171,8 +171,6 @@ $ rostopic list
 
 ## ROS Publisher    
 
-`self.joints_position_cmd = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]`는 gripper, gripper_sub, joint1, joint2, joint3, joint4 총 6개의 joints position을 제어하도록 명령을 줄 수 있습니다.
-
 | |joint position|
 |:--:|:--:|
 |node|/open_manipulator/gripper_position/command, open_manipulator/gripper_sub_position/command, /open_manipulator/joint1_position/command, /open_manipulator/joint2_position/command, /open_manipulator/joint3_position/command, /open_manipulator/joint4_position/command|
@@ -216,25 +214,6 @@ $ rostopic list
 |variables|joint_positions, joint_velocities, joint_efforts|gripper_position, gripper_orientation|moving_state, actuator_state|
 
 <br>
-
-`        self.sub_joint_state = rospy.Subscriber(
-            "/open_manipulator/joint_states", JointState, self.joint_state_callback
-        )`는 positions, velocities, efforts를 subscribe 합니다.<br>
-초기 변수를 `        self.joint_positions = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-        self.joint_velocities = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-        self.joint_efforts = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]'`로 정의하고 로봇에서 joint 정보를 받습니다.
-
-`        self.sub_kinematics_pose = rospy.Subscriber(
-            "/open_manipulator/gripper/kinematics_pose",
-            KinematicsPose,
-            self.kinematics_pose_callback,
-        )`는 kinematicsPose를 subscribe 합니다. KinematicsPose는 position과 orientation이 있습니다. 초기 변수를 `        self._gripper_position = [0.0, 0.0, 0.0]
-        self._gripper_orientation = [0.0, 0.0, 0.0, 0.0]`로 정의하고 로봇에서 Pose 정보를 받습니다.
-
-Openmanipulator state는 moving 중인지, actuator가 사용가능한지 확인하는 메세지 입니다. `        self.sub_robot_state = rospy.Subscriber(
-            "/open_manipulator/states", OpenManipulatorState, self.robot_state_callback
-        )`로 openmanipulator state를 subscribe 합니다. 초기 변수를 `        self.moving_state = ""
-        self.actuator_state = ""`로 받고 string 메세지를 받습니다.
 
 ```
     def init_subscribe_node(self):
