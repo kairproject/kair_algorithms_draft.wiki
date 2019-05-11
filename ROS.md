@@ -207,18 +207,9 @@ ROS geometry_msg 타입 중에서 transform data types
 
 |type|tf|raw message define|
 |:--:|:--:|:--:|
-|Quaternion|tf::Quaternion|float64 x
-float64 y
-float64 z
-float64 w|
-|Vector|tf::Vector3|float64 x
-float64 y
-float64 z|
-|Point|tf::Point|float64 x
-float64 y
-float64 z|
-|Pose|tf::Pose|Point position
-Quaternion orientation|
-|Transfer|tf::Transform|Vector3 translaion
-Quaternion rotation|
+|Quaternion|tf::Quaternion|float64 x,float64 y,float64 z,float64 w|
+|Vector|tf::Vector3|float64 x,float64 y,float64 z|
+|Point|tf::Point|float64 x,float64 y,float64 z|
+|Pose|tf::Pose|Point position,Quaternion orientation|
+|Transfer|tf::Transform|Vector3 translaion,Quaternion rotation|
 <br>
