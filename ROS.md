@@ -12,10 +12,10 @@ ROS 설치를 위해서는 다음 Dockerfile을 참고해주시기 바랍니다.
 [Dockerfile for kairproject using ROS](https://github.com/kairproject/kair_algorithms_draft/blob/master/Dockerfile)
 
 ## 2. Local에 ROS 설치와 프로젝트를 위한 환경 설정
-Dockerfile을 참고하여 local에서 ROS를 설치하여 환경을 설정하여 사용하시기 바랍니다. 
-
+Dockerfile을 참고하여 local에서 ROS를 설치하여 환경을 설정하여 사용하시기 바랍니다. <br>
 Dockerfile의 명령줄 앞에 `sudo` 명령어를 사용하여 설치합니다.
-<br>
+
+
 # ROS Workspace
 ## 1. initial workspace
 ### catkin workspace
