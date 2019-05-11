@@ -105,6 +105,12 @@ publish/subscribe 모델은 단방향 전송이며, 이는 request/reply 상호�
 `from sensor_msgs.msg import JointState`
 `from std_msgs.msg import Float64`
 
+example of srv file
+`int64 A
+int64 B
+---
+int64 Sum`
+
 
 # ROS topic
 현재 실행되고 있는 ROS topic list를 알아봅시다.
