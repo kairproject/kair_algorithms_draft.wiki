@@ -18,11 +18,16 @@
 > _[동현님 Mixcell 연결체크 하는 이유 적어주세요.]_
 
 - Mixcell을 켜서 현재 USB가 연결된 위치를 확인한다. 
-    - Terminal에 `mixcell`
+    - Terminal에 `mixcell` 명령 실행 (아래 그림과 같이 실행됩니다.)
 ![mixcell](https://user-images.githubusercontent.com/17582508/57175450-43e17480-6e87-11e9-9b83-a896bf80e896.png)
 - BAURATE=1000000, MAX. ID=100으로 설정한다.
+
 - 아래 그림에서 PORTS를 바꿔가면서 **SCAN** 버튼을 누른다.
 ![mixcell_setup](https://user-images.githubusercontent.com/17582508/57175878-f287b400-6e8b-11e9-9e7a-87e597540e4e.png)
+
+|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="260" height="180"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="260" height="180"/>|
+|:--:|:--:|
+|연결된 USB일 때| 연결된 USB가 아닐 때|
 
     - 연결된 USB일 때, (아래 Error message는 무시해도 된다. (파란색 네모))
 ![mixcell_success](https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png)
