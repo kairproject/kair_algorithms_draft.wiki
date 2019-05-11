@@ -17,26 +17,21 @@
 ### USB 연결 체크
 > _[동현님 Mixcell 연결체크 하는 이유 적어주세요.]_
 
-- Mixcell을 켜서 현재 USB가 연결된 위치를 확인한다. 
+1. Mixcell을 켜서 현재 USB가 연결된 위치를 확인한다. 
     - Terminal에 `mixcell` 명령 실행 (아래 그림과 같이 실행됩니다.)
 ![mixcell](https://user-images.githubusercontent.com/17582508/57175450-43e17480-6e87-11e9-9b83-a896bf80e896.png)
-- BAURATE=1000000, MAX. ID=100으로 설정한다.
+2. BAURATE=1000000, MAX. ID=100으로 설정한다.
 
-- 아래 그림에서 PORTS를 바꿔가면서 **SCAN** 버튼을 누른다.
+3. 아래 그림에서 PORTS를 바꿔가면서 **SCAN** 버튼을 누른다.
 ![mixcell_setup](https://user-images.githubusercontent.com/17582508/57175878-f287b400-6e8b-11e9-9e7a-87e597540e4e.png)
     - 실행 결과 (아래 Error message는 무시해도 된다. (파란색 네모))
-|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="400"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="400"/>|
+
+|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="500"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="500"/>|
 |:--:|:--:|
 |연결된 USB일 때| 연결된 USB가 아닐 때|
 
-    - 연결된 USB일 때, 
-![mixcell_success](https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png)
-
-    - 연결된 USB가 아닐 때,
-![mixcell_fail](https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png)
-
 > _[동현님 아래 작업 체크 하는 이유 적어주세요.]_
-- `~/catkin_ws/src/modud_kair_control/scripts` path의 파일들 중 `pos_read_write.py`를 실행시켜 `DEVICENAME='dev/ttyUSB0'`와 같이 SCAN이 되는 PORT를 입력한다.
+- `~/catkin_ws/src/modud_kair_control/scripts` path의 파일들 중 `pos_read_write.py` 파일에서`DEVICENAME='dev/ttyUSB0'`와 같이 SCAN이 되는 PORT를 입력한다.
 ![pos_read_write_test](https://user-images.githubusercontent.com/17582508/57175462-56f44480-6e87-11e9-857c-99b992c086df.png)
     - 성공 시
 ![pos_read_write_test_success](https://user-images.githubusercontent.com/17582508/57175465-5c518f00-6e87-11e9-9503-ec81ba7e5b76.png)
