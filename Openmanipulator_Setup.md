@@ -31,16 +31,16 @@
 |연결된 USB일 때| 연결된 USB가 아닐 때|
 
 > _[동현님 아래 작업 체크 하는 이유 적어주세요.]_
-- `~/catkin_ws/src/modud_kair_control/scripts` path의 파일들 중 `pos_read_write.py` 파일에서`DEVICENAME='dev/ttyUSB0'`와 같이 SCAN이 되는 PORT를 입력한다.
+4. `~/catkin_ws/src/modud_kair_control/scripts` path의 파일들 중 `pos_read_write.py` 파일에서`DEVICENAME='dev/ttyUSB0'`와 같이 SCAN이 되는 PORT를 입력한다.
 ![pos_read_write_test](https://user-images.githubusercontent.com/17582508/57175462-56f44480-6e87-11e9-857c-99b992c086df.png)
     - 성공 시
 ![pos_read_write_test_success](https://user-images.githubusercontent.com/17582508/57175465-5c518f00-6e87-11e9-9503-ec81ba7e5b76.png)
 
 ## 실행
-- 보드 전원을 켠다.
+1. 보드 전원을 켠다.
 ![board_power_on](https://user-images.githubusercontent.com/17582508/57176444-26b2a300-6e93-11e9-89f4-969d22fb9a14.png)
 
-- terminal을 실행한다. (각 명령마다 개별적인 terminal에 실행한다.)
+2. terminal을 실행한다. (각 명령마다 개별적인 terminal에 실행한다.)
     - `roscore` 실행.
 ![roscore](https://user-images.githubusercontent.com/17582508/57175620-31683a80-6e89-11e9-9c08-842d1aa919ab.gif)
     - `rosrun modud_kair_control pos_read_write.py` 실행.(이 때, 주의할 점은 켰을 때의 위치로 manipulator가 고정되기 때문에 아래 그림과 같이 손으로 받쳐준다.)
@@ -58,9 +58,9 @@
 ![manipulator_move](https://user-images.githubusercontent.com/17582508/57175740-2bbf2480-6e8a-11e9-8c86-4909003d2bcf.gif)
 
 ## 종료
-- Terminal 종료 순서
+1. Terminal 종료 순서
     1. `open_manipulator_goal_publisher.py`
     2. `open_manipulator_position_control.py`
     3. `pos_read_write.py`
-- 보드의 전원 OFF시 로봇이 바닥에 떨어져 충격을 받는 것을 방지하기 위해 아래와 같이 로봇을 손으로 잡은 채로 꺼준다.  
+2. 보드의 전원 OFF시 로봇이 바닥에 떨어져 충격을 받는 것을 방지하기 위해 아래와 같이 로봇을 손으로 잡은 채로 꺼준다.  
 ![robot_catch_off](https://user-images.githubusercontent.com/17582508/57175481-8dca5a80-6e87-11e9-9e81-cc93b0a6aab0.png)
