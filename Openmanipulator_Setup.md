@@ -24,12 +24,12 @@
 
 - 아래 그림에서 PORTS를 바꿔가면서 **SCAN** 버튼을 누른다.
 ![mixcell_setup](https://user-images.githubusercontent.com/17582508/57175878-f287b400-6e8b-11e9-9e7a-87e597540e4e.png)
-
-|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="260" height="180"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="260" height="180"/>|
+    - 실행 결과 (아래 Error message는 무시해도 된다. (파란색 네모))
+|<img src="https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png" width="400"/>|<img src="https://user-images.githubusercontent.com/17582508/57175455-4a6fec00-6e87-11e9-8316-63b8b93cc062.png" width="400"/>|
 |:--:|:--:|
 |연결된 USB일 때| 연결된 USB가 아닐 때|
 
-    - 연결된 USB일 때, (아래 Error message는 무시해도 된다. (파란색 네모))
+    - 연결된 USB일 때, 
 ![mixcell_success](https://user-images.githubusercontent.com/17582508/57175453-46dc6500-6e87-11e9-9fec-fb9946647a97.png)
 
     - 연결된 USB가 아닐 때,
