@@ -83,8 +83,8 @@ $ cd ~/catkin_ws/
 $ catkin_make  
 ```
 
-`TODO:catkin_ws 캡쳐`  
-<img src="https://user-images.githubusercontent.com/37301677/57565405-5106e200-73f8-11e9-940c-a19eccee45cd.PNG" width="800" height="500"/>  
+<img src="https://user-images.githubusercontent.com/37301677/57565714-911c9380-73fd-11e9-8e68-91d872bffbd1.png" width="200" height="180"/>  
+<img src="https://user-images.githubusercontent.com/37301677/57565715-92e65700-73fd-11e9-96a8-b6766ad4674c.png" width="400" height="180"/>  
 
 ## 2. ROS Package 생성/빌드
 ### ROS Package 구성
