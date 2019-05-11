@@ -157,6 +157,9 @@ $ rostopic list
 /open_manipulator/joint4_position/command
 ```
 위의 노드들이 화면에 나올 것 입니다.
+
+## ROS Publisher    
+
 `self.joints_position_cmd = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]`는 gripper, gripper_sub, joint1, joint2, joint3, joint4 총 6개의 joints position을 제어하도록 명령을 줄 수 있습니다.
 ```
     def init_publish_node(self):
@@ -185,7 +188,8 @@ $ rostopic list
         self.kinematics_cmd = [0.0, 0.0, 0.0]
 ```
 
-# ROS service
+# ROS Subscriber  
+
 `        self.sub_joint_state = rospy.Subscriber(
             "/open_manipulator/joint_states", JointState, self.joint_state_callback
         )`는 positions, velocities, efforts를 subscribe 합니다.<br>
