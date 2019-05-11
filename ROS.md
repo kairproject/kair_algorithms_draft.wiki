@@ -100,8 +100,9 @@ workspace_folder/        -- 작업공간
       CMakeLists.txt     -- package_n에 대한 CMakeLists.txt 파일
       package.xml        -- package_n에 대한 매니패스트
 ```
-`TODO:catkin_ws/src 안의 packages 구성된 모습 캡쳐`  
-<img src="https://user-images.githubusercontent.com/37301677/57565405-5106e200-73f8-11e9-940c-a19eccee45cd.PNG" width="800" height="500"/>  
+<img src="https://user-images.githubusercontent.com/37301677/57565714-911c9380-73fd-11e9-8e68-91d872bffbd1.png" width="200" height="180"/>  
+<img src="https://user-images.githubusercontent.com/37301677/57565715-92e65700-73fd-11e9-96a8-b6766ad4674c.png" width="400" height="180"/>  
+
 
 예시)
 std_msgs, roscpp, rospy에 대한 의존성을 가지는 ‘beginner_tutorials’ 패키지를 만들기 위해 catkin_creaet_pkg 스크립트를 사용합니다.<br>
