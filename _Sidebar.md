@@ -22,7 +22,7 @@
 
 ### OpenManipulator
 
-- [Setup](Setup)
+- [Setup](Openmanipulator_Setup)
 - Default Controller
 - Demo Controller
 
