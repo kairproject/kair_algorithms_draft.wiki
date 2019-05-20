@@ -31,9 +31,4 @@
 
 - Domain Randomization
 
-### Repository Structure
-
-### Continuous Integration
-- Git
 - [Docker](Docker)
-- WandB
