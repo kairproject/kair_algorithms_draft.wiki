@@ -15,8 +15,8 @@
 - [ROS](./ROS)
     - [Setup](./ROS_Setup)
     - [Description](./ROS_Description)
-- Gazebo (Sim)
-- [MuJoCo](MuJoCo-Setup) (Sim)
+- Gazebo
+- [MuJoCo](MuJoCo-Setup)
 
 ### OpenManipulator
 
