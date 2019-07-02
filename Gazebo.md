@@ -3,7 +3,7 @@
 ## Installation  
 Gazebo is installed together when you install `ros-kinetic-desktop-full`
 
-## Launch Gazebo  
+## Launch Gazebo with openmanipulator  
 
 * `roslaunch kair_algorithms open_manipulator_env.launch`  
 
