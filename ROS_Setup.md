@@ -44,7 +44,7 @@ _ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released
 
 ### Clone ROS packages  
 
-You can clone all repository in one command.
+You can clone all repositories in one command.
 ```
 cd src/ && \
 	git clone -b kinetic-devel https://github.com/kairproject/DynamixelSDK.git && \
