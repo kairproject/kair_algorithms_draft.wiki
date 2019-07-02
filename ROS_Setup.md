@@ -58,3 +58,35 @@ cd src/ && \
 ```  
 
 * `cd /DynamixelSDK/python && python setup.py install`
+
+### Install pip  
+
+* `cd`
+* `cd catkin_ws`
+* `sudo wget https://bootstrap.pypa.io/get-pip.py`
+* `sudo python2.7 get-pip.py`
+* `sudo rm get-pip.py`  
+
+### Gym requirements  
+
+* `sudo apt-get update`
+* `sudo apt-get install python3-opengl zlib1g-dev libjpeg-dev patchelf cmake swig libboost-all-dev libsdl2-dev libosmesa6-dev xvfb ffmpeg`  
+
+### Install repository requirements  
+
+* `sudo apt-get remove python-psutil`
+* `cd src/kair_algorithms_draft/scripts`
+* `sudo python2.7 -m pip install -r requirements.txt`
+* `sudo python2.7 -m pip install gym['Box2d']`  
+
+### Permission setting  
+
+* `cd`
+* `cd catkin_ws`
+* `sudo chmod +x -R src/kair_algorithms_draft`  
+
+### Catkin_make  
+
+* `source /opt/ros/kinetic/setup.bash`
+* `catkin_make`
+
