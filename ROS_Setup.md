@@ -17,7 +17,7 @@ _ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released
 * `sudo apt-get install vim`  
 `# or your favortie editor.`  
 
-### install ROS  
+### Install ROS  
 
 
 * `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu xenial main" > /etc/apt/sources.list.d/ros-latest.list'`  
