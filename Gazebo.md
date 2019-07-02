@@ -1,7 +1,7 @@
 # Gazebo  
 
 ## Installation  
-Gazebo is installed together when you install `ros-kinetic-desktop-full`
+Gazebo is installed together when you install `ros-kinetic-desktop-full`.
 
 ## Launch Gazebo with openmanipulator  
 
