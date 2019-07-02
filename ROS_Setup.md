@@ -40,4 +40,21 @@ _ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released
 * `sudo echo "source $CATKIN_WS/devel/setup.bash" >> $HOME/.bashrc`
 * `sudo echo "export ROS_MASTER_URI=http://localhost:11311" >> $HOME/.bashrc`
 * `sudo echo "export ROS_HOSTNAME=localhost" >> $HOME/.bashrc`
-* `sudo source $HOME/.bashrc`
+* `sudo source $HOME/.bashrc`  
+
+### Clone ROS packages  
+
+```
+cd src/ && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/DynamixelSDK.git && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/dynamixel-workbench.git && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/dynamixel-workbench-msgs.git && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/open_manipulator.git && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/open_manipulator_msgs.git && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/open_manipulator_simulations.git && \
+	git clone -b ${ROS_DISTRO}-devel https://github.com/kairproject/robotis_manipulator.git && \
+	git clone https://github.com/gt-ros-pkg/hrl-kdl.git && \
+	git clone https://github.com/kairproject/kair_algorithms_draft.git
+```  
+
+`cd /DynamixelSDK/python && python setup.py install`
