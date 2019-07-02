@@ -14,8 +14,8 @@ ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released 
 * `sudo apt-get update`
 * `sudo apt-get upgrade`
 * `sudo apt-get install git wget`
-`sudo apt-get install vim
-# or your favortie editor.`
+`sudo apt-get install vim`
+`# or your favortie editor.`
 
 
 
