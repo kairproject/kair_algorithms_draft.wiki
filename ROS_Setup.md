@@ -89,5 +89,6 @@ cd src/ && \
 ### Catkin_make  
 
 * `source /opt/ros/kinetic/setup.bash`
-* `catkin_make`
+* `catkin_make`  
 
+It's finished!
