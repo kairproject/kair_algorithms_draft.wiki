@@ -7,7 +7,7 @@
 * python2.7
 * ROS kinetic  
 
-ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released and uses python3, but not stable yet. We will 
+ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released and uses python3, but not stable yet. We will refactor code using ROS2 and python3 when our task is finished.
 
 ## Installation  
 
