@@ -33,4 +33,11 @@ _ROS uses python2.7, but python2 is supported until 1.Jan.2020. ROS2 is released
 
 ### ROS setting  
 
-
+* `mkdir -p catkin_ws/src`
+* `cd catkin_ws`
+* `sudo echo "source /opt/ros/kinetic/setup.bash" >> $HOME/.bashrc`
+* `sudo echo "export PYTHONPATH=/opt/ros/kinetic}/lib/python2.7/dist-packages" >> $HOME/.bashrc`
+* `sudo echo "source $CATKIN_WS/devel/setup.bash" >> $HOME/.bashrc`
+* `sudo echo "export ROS_MASTER_URI=http://localhost:11311" >> $HOME/.bashrc`
+* `sudo echo "export ROS_HOSTNAME=localhost" >> $HOME/.bashrc`
+* `sudo source $HOME/.bashrc`
