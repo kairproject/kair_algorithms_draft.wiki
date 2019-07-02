@@ -92,3 +92,6 @@ cd src/ && \
 * `catkin_make`  
 
 It's finished!
+
+## Issues  
+When you have issues with setup, just fix your issue and continue our setting description.
